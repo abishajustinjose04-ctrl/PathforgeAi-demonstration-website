@@ -1,0 +1,8 @@
+{
+  "name": "Remix PathForge AI",
+  "description": "PathForge AI — Potential to Readiness. Explore the AI-powered education and career guidance platform featuring nine student-development modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
