@@ -1,25 +1,3 @@
-<<<<<<< HEAD
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/0b17fcfe-b775-4d89-b2ab-6445c5902fa2
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-=======
 # PathForge AI — Potential to Readiness
 
 A responsive single-page presentation website for **PathForge AI**, showcasing the platform's purpose, student challenges and solutions, entry workflow, all nine implemented modules, walkthrough demonstration video, filterable screenshot gallery, technology stack, future scope, FAQ, and developer profile.
@@ -129,4 +107,3 @@ npm run build
 ## Developer
 
 Created by **Abisha J.** — Computer Science Engineering Student (Class of 2028), St. Xavier's Catholic College of Engineering, Kanyakumari, India.
->>>>>>> adab6eb2cccda1c7685f7eacfd64a8b6f14689e2
